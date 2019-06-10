@@ -1,0 +1,1 @@
+RoMatch is a module with a functional API that allows for you to easily match players together with little effort. You can leave all the hard work to RoMatch and focus on what matters, your game. 
